@@ -4,7 +4,7 @@ We keep the master branches for these two repos (i.e. Swift-cfenv and swift-hell
 
 | Swift-cfenv | swift-helloworld | Version | Comment |
 | --- | --- | --- | --- |
-| master | master | Compatible with the Swift version supported by installed Swift buildpack | Should be compatible with each other |
+| master | master | Compatible with the Swift version supported by the Swift buildpack installed on Bluemix | Should be compatible with each other |
 |develop | develop | Compatible with a newer Swift version than version supported by master | Should be compatible with each other |
 
 Please note that both repos are setup for continuous integration using Travis CI.
