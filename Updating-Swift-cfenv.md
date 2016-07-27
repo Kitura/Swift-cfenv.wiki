@@ -1,8 +1,6 @@
 Whenever updates are made to the Swift-cfenv package, please make sure you also update the swift-helloworld repo, which can be found at: https://github.com/IBM-Bluemix/swift-helloworld.
 
-We keep the master branches for these two repos (i.e. Swift-cfenv and swift-helloworld) compatible with the latest Swift version supported by the [Swift buildpack](https://github.com/IBM-Swift/swift-buildpack) **currently** installed on Bluemix. Now, the develop branches for these two repos may be compatible with a newer version of the Swift binaries.
-
-Both repo's branches:
+We keep the master branches for these two repos (i.e. Swift-cfenv and swift-helloworld) compatible with the latest Swift version supported by the [Swift buildpack](https://github.com/IBM-Swift/swift-buildpack) **currently** installed on Bluemix. Now, the develop branches for these two repos may be compatible with a newer version of the Swift binaries. The following table captures this:
 
 | Swift-cfenv | swift-helloworld | Version | Comment |
 | --- | --- | --- | --- |
