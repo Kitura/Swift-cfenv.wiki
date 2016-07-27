@@ -9,7 +9,7 @@ We keep the master branches for these two repos (i.e. Swift-cfenv and swift-hell
 
 Please note that both repos are setup for continuous integration using Travis CI.
 
-When you make changes to the repos, please use your own branch to test your changes before putting them into the develop branch. You would create you own branch with the following commands:
+When you make changes to the repos, please use your own branch to test your changes before putting them into the develop branch. You can follow the following steps to create your own branch:
 
 ```
 $ git checkout develop
