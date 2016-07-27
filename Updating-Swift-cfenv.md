@@ -22,7 +22,7 @@ $ git checkout -b {your branch name}
 $ git push --set-upstream origin {your branch name}
 ```
 This creates your branch on GitHub.
-```
+
 Update the .travis.yml file to enable building your branch:
 ```
 -- branches:
