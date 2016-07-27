@@ -39,10 +39,7 @@ $ git push
 ```
 That will commit your changes locally and push them up to GitHub for the Travis CI build to pick up.  To check on the Travis CI build, go to the following URL:
 
-<https://travis-ci.org/IBM-Swift/Swift-cfenv/branches>
-
-or
-
-<https://travis-ci.org/IBM-Bluemix/swift-helloworld/branches>
+- <https://travis-ci.org/IBM-Swift/Swift-cfenv/branches>
+- <https://travis-ci.org/IBM-Bluemix/swift-helloworld/branches>
 
 You should see your branch there and you can checkout the status of the build.
