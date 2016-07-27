@@ -1,7 +1,7 @@
 If you are updating Swift-cfenv or swift-helloworld here are some things that you need to know.
 
-1.  The Master branches are currently at the 06-06 version of swift
-2.  The Develop branches currently work with the 06-20 version of swift
+1.  The Master branches are currently at the version in the swift buildpack
+2.  The Develop branches may be at a higher swift version than the master branch
 
 The Swift-cfenv master branch has not been updated to the 06-20 version yet because of the bluemix buildpack
 
@@ -9,8 +9,8 @@ Both repo's branches:
 
 | Swift-cfenv | swift-helloworld | Version | Comment |
 | --- | --- | --- | --- |
-| master | master | Swift 06-06 | should be compatible with each other |
-|develop | develop | Swift 06-20 | should be compatible with each other |
+| master | master | version of the swift buildpack | should be compatible with each other |
+|develop | develop | can be a higher level than master | should be compatible with each other |
 
 Both repo's are setup to use travis ci
 
