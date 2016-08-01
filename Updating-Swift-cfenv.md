@@ -43,3 +43,5 @@ That will commit your changes locally and push them up to GitHub for the Travis 
 - <https://travis-ci.org/IBM-Bluemix/swift-helloworld/branches>
 
 You should see your branch there and you can checkout the status of the build.
+
+Finally, when a new version of the Swift-cfenv should be made available for consumption, please make sure that correspond the corresponding Git tag along with a new release version.
