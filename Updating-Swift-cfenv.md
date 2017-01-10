@@ -23,6 +23,13 @@ $ git push --set-upstream origin issue.{your branch name}
 ```
 This creates your branch on GitHub.
 
+```
+$ git add .travis.yml
+$ git commit -m "Your comment here"
+$ git push
+```
+That will commit your changes locally and push them up to GitHub for the Travis CI build to pick up.  
+
 No need to update the .travis.yml file to enable building your branch.  It has a regular expression in it to handle your branch name:
 ```
 branches:
@@ -32,12 +39,7 @@ branches:
     - /^issue.*$/
 ```
 
-```
-$ git add .travis.yml
-$ git commit -m "Your comment here"
-$ git push
-```
-That will commit your changes locally and push them up to GitHub for the Travis CI build to pick up.  To check on the Travis CI build, go to the following URL:
+To check on the Travis CI build, go to the following URL:
 
 - <https://travis-ci.org/IBM-Swift/Swift-cfenv/branches>
 - <https://travis-ci.org/IBM-Bluemix/swift-helloworld/branches>
