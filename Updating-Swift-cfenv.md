@@ -18,20 +18,20 @@ $ git pull
 This makes sure you have the latest changes from the develop branch.
 
 ```
-$ git checkout -b {your branch name}
-$ git push --set-upstream origin {your branch name}
+$ git checkout -b issue.{your branch name}
+$ git push --set-upstream origin issue.{your branch name}
 ```
 This creates your branch on GitHub.
 
-Update the .travis.yml file to enable building your branch:
+No need to update the .travis.yml file to enable building your branch.  It has a regular expression in it to handle your branch name:
 ```
--- branches:
---  only:
---    - master
---    - develop
---    - {your branch}
+branches:
+  only:
+    - master
+    - develop
+    - /^issue.*$/
 ```
-Commit your changes to the .travis.yml file:
+
 ```
 $ git add .travis.yml
 $ git commit -m "Your comment here"
@@ -44,4 +44,4 @@ That will commit your changes locally and push them up to GitHub for the Travis 
 
 You should see your branch there and you can checkout the status of the build.
 
-Finally, when a new version of the Swift-cfenv should be made available for consumption, please make sure that correspond the corresponding Git tag along with a new release version.
+Finally, when a new version of the Swift-cfenv should be made available for consumption, please make sure that new GitHub tag along with a new release version are specified.
