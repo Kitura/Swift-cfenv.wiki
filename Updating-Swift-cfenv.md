@@ -24,7 +24,7 @@ $ git push --set-upstream origin issue.{your branch name}
 This creates your branch on GitHub.
 
 ```
-$ git add .travis.yml
+$ {make you change}
 $ git commit -m "Your comment here"
 $ git push
 ```
